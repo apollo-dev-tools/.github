@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" width="1600" height="860">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbc94a"/><stop offset="1" stop-color="#f0a91c"/></linearGradient></defs>
+<rect width="1600" height="860" fill="url(#sky)"/>
+<circle cx="800" cy="4255" r="3600" fill="#141617"/>
+<g transform="translate(-260.86 -196.75) scale(1.235)"><path d="M512 250 L748 760 L658 760 L512 430 L366 760 L276 760 Z" fill="#141617"/><path d="M408 620 Q512 572 616 620" fill="none" stroke="#141617" stroke-width="52" stroke-linecap="round"/><circle cx="742" cy="306" r="46" fill="#141617"/></g>
+<g fill="#141617" font-family="&apos;Rec Sans Mt.Baker&apos;"><text x="752" y="352" font-size="98" font-weight="700">Apollo</text><text x="752" y="462" font-size="98" font-weight="700">Dev Tools</text><text x="756" y="522" font-size="28">A tool set for software engineers</text></g>
+<text x="756" y="566" font-size="28" font-family="Songti SC" font-weight="700" fill="#141617">软件工程师的工具集</text>
+<text x="1500" y="150" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">长</text>
+<text x="1500" y="212" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">夜</text>
+<text x="1500" y="274" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">终</text>
+<text x="1500" y="336" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">端</text>
+<text x="1500" y="398" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">灯</text>
+<text x="1500" y="460" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">未</text>
+<text x="1500" y="522" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">眠</text>
+<text x="1434" y="150" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">群</text>
+<text x="1434" y="212" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">工</text>
+<text x="1434" y="274" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">分</text>
+<text x="1434" y="336" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">屏</text>
+<text x="1434" y="398" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">各</text>
+<text x="1434" y="460" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">争</text>
+<text x="1434" y="522" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">先</text>
+<text x="1368" y="150" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">一</text>
+<text x="1368" y="212" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">窗</text>
+<text x="1368" y="274" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">便</text>
+<text x="1368" y="336" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">晓</text>
+<text x="1368" y="398" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">谁</text>
+<text x="1368" y="460" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">相</text>
+<text x="1368" y="522" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">唤</text>
+<text x="1302" y="150" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">昼</text>
+<text x="1302" y="212" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">夜</text>
+<text x="1302" y="274" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">同</text>
+<text x="1302" y="336" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">辉</text>
+<text x="1302" y="398" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">十</text>
+<text x="1302" y="460" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">七</text>
+<text x="1302" y="522" font-size="46" text-anchor="middle" font-family="Songti SC" font-weight="900" fill="#141617">弦</text>
+<text x="80" y="776" font-size="30" font-family="&apos;Rec Mono St.Helens&apos;" font-weight="700" fill="#fbc94a">apollo-core</text><text x="80" y="815" font-size="22" font-family="&apos;Rec Sans Mt.Baker&apos;" fill="#d5c4a1">keeps terminals alive</text>
+<text x="378" y="776" font-size="30" font-family="&apos;Rec Mono St.Helens&apos;" font-weight="700" fill="#fbc94a">apollo-tui</text><text x="378" y="815" font-size="22" font-family="&apos;Rec Sans Mt.Baker&apos;" fill="#d5c4a1">a tmux-style workspace</text>
+<text x="676" y="776" font-size="30" font-family="&apos;Rec Mono St.Helens&apos;" font-weight="700" fill="#fbc94a">apollo-app</text><text x="676" y="815" font-size="22" font-family="&apos;Rec Sans Mt.Baker&apos;" fill="#d5c4a1">agents on your desktop</text>
+<text x="974" y="776" font-size="30" font-family="&apos;Rec Mono St.Helens&apos;" font-weight="700" fill="#fbc94a">apollo-theme</text><text x="974" y="815" font-size="22" font-family="&apos;Rec Sans Mt.Baker&apos;" fill="#d5c4a1">colors for 17 apps</text>
+<text x="1272" y="776" font-size="30" font-family="&apos;Rec Mono St.Helens&apos;" font-weight="700" fill="#fbc94a">apollo-palette</text><text x="1272" y="815" font-size="22" font-family="&apos;Rec Sans Mt.Baker&apos;" fill="#d5c4a1">every color explained</text>
+</svg>
