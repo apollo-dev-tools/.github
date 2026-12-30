@@ -1,8 +1,10 @@
 <img src="https://raw.githubusercontent.com/apollo-dev-tools/.github/main/profile/hero.png" alt="Apollo Dev Tools, a tool set for software engineers: a black A rises from a dark horizon under a round moon, beside a four-line Chinese poem. Along the horizon: apollo-core, apollo-tui, apollo-app, apollo-theme, apollo-palette." width="100%">
 
+<!-- GitHub sizes a table to its content; the wide, empty images stretch this one to the full width. -->
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="36%" align="center">
+<img src="https://raw.githubusercontent.com/apollo-dev-tools/.github/main/profile/spacer.png" alt="" width="2000" height="1">
 
 长夜终端灯未眠，<br>
 群工分屏各争先。<br>
@@ -10,7 +12,8 @@
 昼夜同辉十七弦。
 
 </td>
-<td width="50%" align="center">
+<td width="64%" align="center">
+<img src="https://raw.githubusercontent.com/apollo-dev-tools/.github/main/profile/spacer.png" alt="" width="2000" height="1">
 
 The night is long; the terminals stay lit.<br>
 In every pane an agent does its bit.<br>
